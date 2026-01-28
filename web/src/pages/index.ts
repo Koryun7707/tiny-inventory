@@ -1,0 +1,9 @@
+export { LoginPage } from './LoginPage';
+export { DashboardPage } from './DashboardPage';
+export { StoresListPage } from './StoresListPage';
+export { StoreDetailPage } from './StoreDetailPage';
+export { StoreFormPage } from './StoreFormPage';
+export { ProductsListPage } from './ProductsListPage';
+export { ProductDetailPage } from './ProductDetailPage';
+export { ProductFormPage } from './ProductFormPage';
+export { NotFoundPage } from './NotFoundPage';
